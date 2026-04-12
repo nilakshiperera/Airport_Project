@@ -56,9 +56,6 @@ cost-effectiveness while migrating from on-premises to cloud.
 | CloudFront | $932.34 |
 | **Total** | **$15,263.72** |
 
-## Team
-SLTC Research University — BSc Cybersecurity
-Group Members: 22UG2-0123, 22UG2-0085, 22UG2-0584, 22UG2-0178
 
 ## Date
 February 2025
